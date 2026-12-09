@@ -1,8 +1,8 @@
 from datetime import date
 
-from book_reader import Book, Reader
+from Library.book_reader import Book, Reader
 from loan_policy import LoanPolicy
-from penalty_calculator import PenaltyCalculator
+from Library.penalty_calculator import PenaltyCalculator
 
 
 class Library:
