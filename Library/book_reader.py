@@ -3,7 +3,7 @@ LOANED = "loaned"
 RESERVED = "reserved"
 
 class Book:
-    def init(self, isbn, title, status = AVAILABLE ):
+    def __init__(self, isbn, title, status = AVAILABLE ):
         self.isbn=isbn
         self.title = title
         self.status = status
@@ -18,7 +18,7 @@ class Book:
 
 
 class Reader:
-    def init(self, reader_id, limit = 5 ):
+    def __init__(self, reader_id, limit = 5 ):
         self.id = reader_id
         self.limit = limit
         self.borrowed_books = {}
